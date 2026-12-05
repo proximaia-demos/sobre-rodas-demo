@@ -1,113 +1,422 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sobre Rodas | Motos elétricas</title>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sobre Rodas | Motos Elétricas no Rio de Janeiro (demo)</title>
+<meta name="description" content="Sobre Rodas Motos Elétricas. Catálogo de motos elétricas, revisão, peças e acessórios. Lojas em Nova Iguaçu, Unamar e Bento Ribeiro.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Sobre Rodas, a maior loja de motos elétricas do Rio de Janeiro. 21x no cartão, pix ou dinheiro.">
-<meta property="og:title" content="Sobre Rodas | Motos elétricas"><meta property="og:description" content="A maior loja de motos elétricas do Rio de Janeiro."><meta property="og:image" content="img/og.jpg">
+<link rel="canonical" href="https://proximaia-demos.github.io/sobre-rodas-demo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sobre Rodas | Motos Elétricas">
+<meta property="og:description" content="Catálogo de motos elétricas, revisão e peças. Rio de Janeiro.">
+<meta property="og:image" content="https://proximaia-demos.github.io/sobre-rodas-demo/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://proximaia-demos.github.io/sobre-rodas-demo/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070707">
+<link rel="icon" href="img/logo_r1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--y:#FDB913;--k:#0b0b0b;--g:#161616}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-html{overflow-x:hidden}body{background:var(--k);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:clip}
-.grid{position:fixed;inset:0;z-index:0;background-image:linear-gradient(rgba(253,185,19,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(253,185,19,.09) 1px,transparent 1px);background-size:56px 56px;animation:gm 6s linear infinite;mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%)}
-@keyframes gm{to{background-position:0 56px,56px 0}}
-header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:linear-gradient(#000c,#0000)}
-.btn{display:inline-flex;gap:8px;align-items:center;background:var(--y);color:#000;font-weight:800;padding:13px 22px;border-radius:999px;text-decoration:none;box-shadow:0 0 0 0 #fdb91388;animation:pulse 2.4s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 16px #fdb91300}}
-.logo{display:block}
-section{position:relative;z-index:1}
-.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;padding:90px 6vw 40px}
-.hero .logo{width:min(340px,70vw);margin-bottom:22px;animation:rise .9s both}
-h1{font-size:clamp(34px,5.6vw,72px);line-height:1;font-weight:900;letter-spacing:-.02em;animation:rise .9s .15s both}
-h1 em{color:var(--y);font-style:normal}
-.hero p{margin:18px 0 26px;color:#cfcfcf;font-size:clamp(16px,1.6vw,21px);max-width:520px;animation:rise .9s .3s both}
-@keyframes rise{from{opacity:0;transform:translateY(34px)}}
-.stage{position:relative;height:78vh;animation:enter 1.4s .2s cubic-bezier(.2,.8,.2,1) both}
-@keyframes enter{from{opacity:0;transform:translateX(120px) scale(.92)}}
-.stage:before{content:"";position:absolute;inset:8% -10% 0 -10%;background:radial-gradient(circle,#fdb91355,transparent 62%);filter:blur(10px)}
-.stage img{position:relative;height:100%;width:auto;max-width:100%;margin:auto;display:block;border-radius:22px;object-fit:cover;aspect-ratio:4/5;box-shadow:0 30px 80px #000a;transform:translateY(var(--py,0))}
-.tag{position:absolute;left:0;bottom:6%;background:var(--y);color:#000;font-weight:900;padding:6px 14px;border-radius:6px;transform:rotate(-4deg)}
-.marq{background:var(--y);color:#000;font-weight:900;overflow:hidden;white-space:nowrap;padding:14px 0;z-index:1;position:relative}
-.marq span{display:inline-block;padding-left:100%;animation:mq 22s linear infinite;letter-spacing:.08em}
-@keyframes mq{to{transform:translateX(-100%)}}
-.scn{height:340vh;position:relative}
-.sticky{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0 6vw;gap:30px}
-.sticky h2{font-size:clamp(30px,4.4vw,58px);font-weight:900;line-height:1.02}.sticky h2 b{color:var(--y)}
-.sticky .txt{position:relative;height:230px}
-.sticky .txt>div{position:absolute;inset:0;opacity:0;transform:translateY(30px);transition:.5s}
-.sticky .txt>div.on{opacity:1;transform:none}
-.sticky p{color:#cfcfcf;margin-top:14px;font-size:18px;max-width:480px}
-.frames{position:relative;height:82vh}
-.frames img{position:absolute;left:50%;top:0;height:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;transform:translateX(-50%) scale(.94);opacity:0;transition:.6s;box-shadow:0 30px 80px #000a}
-.frames img.on{opacity:1;transform:translateX(-50%) scale(1)}
-.wheel{position:absolute;right:4%;bottom:4%;width:86px;height:86px;border:7px solid var(--y);border-radius:50%;transform:rotate(var(--r,0deg));z-index:3}
-.wheel:before,.wheel:after{content:"";position:absolute;inset:50% 0 auto;height:6px;background:var(--y);transform:translateY(-3px)}
-.wheel:after{transform:translateY(-3px) rotate(90deg)}
-.prog{position:fixed;left:0;top:0;height:4px;background:var(--y);z-index:40;width:var(--p,0%)}
-.cat{padding:100px 6vw}
-.cat h2,.proof h2{font-size:clamp(28px,4vw,52px);font-weight:900;margin-bottom:28px}.cat h2 b,.proof h2 b{color:var(--y)}
-.card{background:var(--g);border:1px solid #2a2a2a;border-radius:22px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;max-width:980px}
-.card img{width:100%;height:100%;object-fit:cover;max-height:520px;cursor:grab}
-.card .in{padding:30px;display:flex;flex-direction:column;justify-content:center;gap:14px}
-.card h3{font-size:40px}.card small{color:#aaa}
-.note{margin-top:18px;color:#9a9a9a;font-size:14px;max-width:720px}
-.proof{padding:60px 6vw 110px}
-.pr{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.pr a{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:9/16;display:block;background:#222;transition:transform .3s}.pr a:hover{transform:translateY(-8px)}
-.pr img{width:100%;height:100%;object-fit:cover}
-.pr span{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 12px;background:linear-gradient(#0000,#000d);font-weight:700;font-size:13px}
-footer{position:relative;z-index:1;border-top:1px solid #2a2a2a;padding:36px 6vw;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;color:#aaa}
-.ic{display:flex;gap:14px}.ic a{width:46px;height:46px;border-radius:50%;background:var(--y);display:grid;place-items:center}.ic svg{width:24px;height:24px;fill:#000}
-.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px #000a}.fab svg{width:34px;height:34px;fill:#fff}
-#ck{position:fixed;left:14px;right:14px;bottom:92px;z-index:50;background:#fff;color:#111;border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;max-width:640px;font-size:14px}
-#ck button{border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer}#ck .a{background:#111;color:#fff}#ck .r{background:#eee}
-.rv{opacity:0;transform:translateY(40px);transition:.8s}.rv.in{opacity:1;transform:none}
-@media(max-width:820px){.hero,.sticky{grid-template-columns:1fr}.hero{padding-top:84px;text-align:left}header .btn{padding:10px 15px;font-size:13px}.stage{height:62vh}.sticky{align-content:center;gap:10px;padding-top:56px}.frames{height:52vh}.sticky .txt{height:170px}.card{grid-template-columns:1fr}.pr{grid-template-columns:repeat(2,1fr)}.wheel{width:60px;height:60px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style></head><body>
-<div class="prog" id="prog"></div><div class="grid"></div>
-<svg style="display:none"><symbol id="wa" viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.900 1.500 6.900 0 12.500-5.600 12.500-12.500S22.900 3 16 3zm0 22.800c-1.900 0-3.700-.5-5.300-1.500l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10.300 10.300 0 1 1 9.200 5.200zm5.700-7.700c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200s-.8 1-1 1.200c-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.1-.2.200-.3.300-.5.100-.2 0-.4 0-.6l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100 3.400 1.400 3.400.9 4 .9.600-.1 1.900-.8 2.200-1.500.3-.8.3-1.400.2-1.500-.1-.1-.3-.2-.6-.4z"/></symbol>
-<symbol id="ig" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.500a4.500 4.500 0 1 1 0 9 4.500 4.500 0 0 1 0-9zm0 2a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5zM17.500 5.800a1.100 1.100 0 1 1 0 2.200 1.100 1.100 0 0 1 0-2.200z"/></symbol></svg>
-<header><span></span>
-<a class="btn" href="https://wa.me/5521973489925?text=Ol%C3%A1!%20Vi%20a%20Sobre%20Rodas%20e%20quero%20saber%20mais." target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg>Falar no WhatsApp</a>
+:root{--bg:#070707;--bg2:#121212;--ac:#fdb913;--ac2:#ffd54a;--w:#f5f5f5}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--w);font-family:'Barlow Condensed',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;overflow-x:hidden;line-height:1.45}
+@supports(overflow:clip){body{overflow-x:clip}}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.02}
+em{font-style:normal;color:var(--ac2)}
+.wi{width:1.25em;height:1.25em;fill:currentColor;flex:none}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--ac);color:#fff;font-weight:800;padding:13px 22px;border-radius:99px;font-size:15px;box-shadow:0 10px 30px #fdb91366;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.tag{position:absolute;left:12px;bottom:12px;background:#000a;color:#fffd;font-size:10px;padding:4px 9px;border-radius:99px;letter-spacing:.4px;z-index:3}
+
+#pre{position:fixed;inset:0;z-index:200;background:var(--bg);display:grid;place-items:center;transition:opacity .6s}
+#pre .ring{position:absolute;width:60vmin;height:60vmin;border-radius:50%;border:2px solid #fdb91366;animation:rg 1.2s ease-out forwards}
+@keyframes rg{from{transform:scale(.4);opacity:1}to{transform:scale(1.8);opacity:0}}
+#pre img{width:min(300px,70vw);animation:pop .7s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+#pre.done{opacity:0;pointer-events:none}
+
+header{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;align-items:center;justify-content:space-between;padding:10px 4vw;background:#070707d9;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #fdb91355}
+header .lg{display:flex;align-items:center;gap:10px}
+header .lg img{width:auto;height:46px}
+header .lg b{font-size:14px;letter-spacing:.2em}
+header .btn{padding:9px 16px;font-size:14px;box-shadow:none}
+#sp{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--ac2);transform-origin:0 50%;transform:scaleX(0);z-index:100}
+
+.streaks{position:absolute;inset:-25%;background:repeating-linear-gradient(118deg,transparent 0 120px,#fdb9131a 120px 124px,transparent 124px 260px);will-change:transform}
+.hero{min-height:100svh;position:relative;display:grid;align-content:center;justify-items:center;text-align:center;padding:96px 6vw 70px;overflow:hidden}
+.hero .glow{position:absolute;left:50%;top:60%;width:90vmin;height:90vmin;transform:translate(-50%,-50%);background:radial-gradient(circle,#fdb91366,#0000 68%)}
+.hero .big-logo{position:relative;width:min(420px,84vw);height:auto;filter:drop-shadow(0 12px 50px #fdb913aa)}
+.hero h1{position:relative;margin-top:20px;font-size:clamp(40px,9vw,92px);text-transform:uppercase}
+.hero h1 span{display:block;font-size:.34em;letter-spacing:.02em;margin-top:12px;color:var(--ac2);font-weight:800}
+.hero p.sub{position:relative;margin:14px auto 0;max-width:46ch;color:#d2d2d2;font-size:clamp(14px,1.6vw,17px)}
+.hero .btn{position:relative;margin-top:20px}
+.hero .bike{position:relative;margin-top:28px;width:min(640px,88vw);will-change:transform;filter:drop-shadow(0 30px 40px #000c)}
+.hero .cue{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:2px;color:var(--ac2);text-transform:uppercase}
+
+.ride{height:300vh;position:relative}
+.ride .stage{position:sticky;top:0;height:100svh;overflow:hidden}
+.ride .txt{position:absolute;top:13svh;left:0;right:0;text-align:center;padding:0 6vw;z-index:2}
+.ride .txt h2{font-size:clamp(34px,7vw,76px);text-transform:uppercase}
+.ride .txt p{color:#d2d2d2;max-width:44ch;margin:10px auto 0;font-size:clamp(13px,1.5vw,16px)}
+.ride .road{position:absolute;left:0;right:0;bottom:17svh;height:3px;background:linear-gradient(90deg,#0000,var(--ac2),#0000)}
+.ride .rider{position:absolute;bottom:calc(17svh + 3px);left:0;width:min(640px,92vw,70svh);will-change:transform}
+.ride .stack{position:relative;aspect-ratio:1460/930}
+.ride .stack img{position:absolute;display:block}
+.ride .frame{left:0;top:0;width:100%;height:100%;z-index:2}
+.ride .wheel{will-change:transform;z-index:1}
+.ride .spec{position:absolute;bottom:8svh;left:0;right:0;display:flex;justify-content:center;gap:24px;flex-wrap:wrap;font-size:13px;color:#d2d2d2;z-index:2;padding:0 5vw}
+.ride .spec b{display:block;color:var(--ac2);font-size:16px}
+
+.rib{background:var(--ac);color:#fff;font-weight:900;overflow:hidden;white-space:nowrap;padding:13px 0;text-transform:uppercase;font-size:14px;letter-spacing:.06em}
+.rib div{display:inline-block;animation:mq 26s linear infinite}
+.rib span{margin:0 14px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.hs{position:relative}
+.hs .stk{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.hs .streaks{opacity:.7}
+.hs .ti{position:relative;padding:0 6vw;margin-bottom:18px}
+.hs .ti h2{font-size:clamp(30px,6vw,64px);text-transform:uppercase}
+.hs .ti p{color:#d2d2d2;margin-top:8px;max-width:50ch;font-size:14px}
+.track{position:relative;display:flex;gap:5vw;padding:0 6vw;will-change:transform;width:max-content}
+.card{width:min(82vw,520px);flex:none;background:linear-gradient(180deg,#1c1c1c,#0c0c0c);border:1px solid #fdb91366;border-radius:4px;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,0 100%);overflow:hidden;box-shadow:0 30px 60px #0009;will-change:transform}
+.shot{position:relative;aspect-ratio:16/9;background:#0a0a0a;overflow:hidden;cursor:pointer}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s;will-change:transform}
+.shot img.b{opacity:0}
+.shot.flip img.b{opacity:1}
+.shot.flip img.a{opacity:0}
+.shot .idx{position:absolute;right:14px;top:10px;font-weight:900;font-size:28px;color:#ffffff40;z-index:3}
+.meta{padding:16px 18px 20px}
+.meta .kick{color:var(--ac2);text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}
+.meta h3{font-size:clamp(20px,5vw,28px);margin:6px 0 8px}
+.meta p{color:#d2d2d2;font-size:13.5px;min-height:3.9em}
+.meta .btn{margin-top:12px;padding:11px 18px;font-size:14px}
+.meta .hint{margin-top:8px;font-size:11px;color:#8f8f8f}
+
+.loja{position:relative;padding:14vh 6vw;text-align:center;overflow:hidden}
+.loja .n{font-size:clamp(110px,34vw,330px);font-weight:900;line-height:.9;color:transparent;-webkit-text-stroke:2px var(--ac2);will-change:transform}
+.loja h2{font-size:clamp(26px,5vw,52px);text-transform:uppercase;margin-top:6px}
+.loja p{margin:14px auto 0;max-width:52ch;color:#d2d2d2}
+.loja .info{display:grid;gap:14px;max-width:760px;margin:34px auto 0;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));text-align:left}
+.loja .info div{border:1px solid #fdb91366;border-radius:16px;padding:16px 18px;background:#141414aa}
+.loja .info b{display:block;color:var(--ac2);font-size:12px;letter-spacing:2px;text-transform:uppercase;margin-bottom:4px}
+
+.sv{padding:10vh 6vw}
+.sv h2{font-size:clamp(28px,5.5vw,56px);text-transform:uppercase;text-align:center;margin-bottom:6vh}
+.sg{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));max-width:1100px;margin:0 auto}
+.sc{border:1px solid #fdb91366;background:linear-gradient(160deg,#1c1c1c,#0c0c0c);border-radius:4px;padding:22px}
+.sc svg{width:34px;height:34px;stroke:var(--ac2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.sc b{display:block;font-size:18px;margin-bottom:4px}
+.sc span{color:#d2d2d2;font-size:14px}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+
+.cta{padding:12vh 6vw;text-align:center;background:radial-gradient(circle at 50% 100%,#fdb91366,#0000 60%)}
+.cta h2{font-size:clamp(34px,7vw,76px);text-transform:uppercase;margin-bottom:22px}
+
+footer{background:#030303;border-top:1px solid #fdb91355;padding:46px 5vw 200px;text-align:center}
+footer .fl img{width:auto;height:130px;margin:0 auto}
+footer .soc{display:flex;gap:14px;justify-content:center;margin:18px 0}
+footer .soc a{width:48px;height:48px;border-radius:50%;background:var(--ac);display:grid;place-items:center;color:#fff}
+footer .soc svg{width:24px;height:24px}
+footer .soc .wi{fill:#fff}
+footer small{display:block;color:#9a9a9a;font-size:12px;margin-top:8px}
+footer small a{text-decoration:underline}
+footer .cr{margin-top:18px;font-weight:800;letter-spacing:.04em}
+.fab{position:fixed;right:14px;bottom:14px;z-index:80;width:50px;height:50px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px #000a}
+.fab .wi{width:26px;height:26px}
+#ck{position:fixed;left:12px;right:12px;bottom:76px;max-width:460px;z-index:120;background:#1c1c1c;border:1px solid var(--ac);border-radius:16px;padding:14px 16px;font-size:13px;display:none}
+#ck.show{display:block}
+#ck p{margin-bottom:10px}
+#ck a{text-decoration:underline}
+#ck .b{display:flex;gap:8px}
+#ck button{flex:1;padding:10px;border-radius:99px;border:1px solid var(--ac2);background:transparent;color:#fff;font-weight:800;-webkit-appearance:none;appearance:none}
+#ck button.p{background:var(--ac);border-color:var(--ac)}
+#pv{position:fixed;inset:0;background:#000b;z-index:130;display:none;place-items:center;padding:18px}
+#pv.show{display:grid}
+#pv>div{background:#1c1c1c;border:1px solid var(--ac);max-width:520px;border-radius:16px;padding:22px;font-size:14px;line-height:1.5}
+#pv h3{margin-bottom:8px}
+#pv button{margin-top:14px;padding:10px 20px;border-radius:99px;border:0;background:var(--ac);color:#fff;font-weight:800}
+@media(max-width:820px){
+ .hero{padding-top:90px}
+ .card{width:80vw}
+ .meta p{min-height:5.2em}
+ .loja{padding:9vh 6vw}
+ .sv{padding:8vh 6vw}
+ .ride .rider{width:min(94vw,70svh)}
+ .hs .stk{justify-content:flex-start;padding-top:84px}
+}
+@media(prefers-reduced-motion:reduce){
+ *{animation:none!important;transition:none!important}
+ .ride{height:auto}.ride .stage{position:static;height:auto;padding:14vh 0 22vh}
+ .ride .rider{position:relative;margin:30vh auto 0;transform:none!important}
+ .hs{height:auto!important}.hs .stk{position:static;height:auto;padding:8vh 0}
+ .track{overflow-x:auto;width:auto}
+ .rv{opacity:1;transform:none}
+}
+
+.btn,.rib,#ck .p{color:#111!important}
+.btn svg{fill:currentColor}
+body{font-size:17px}
+.slash{position:absolute;top:-10%;bottom:-10%;width:40vw;left:-12vw;background:linear-gradient(90deg,#fdb91333,#0000);transform:skewX(-18deg);pointer-events:none}
+.slash.r{left:auto;right:-14vw;background:linear-gradient(270deg,#fdb91326,#0000)}
+.hero .big-logo{filter:drop-shadow(0 10px 60px #fdb91399)}
+.hero h1{font-size:clamp(34px,8vw,84px)}
+.hero h1 span{letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.hero .bike{filter:drop-shadow(0 30px 40px #000c) drop-shadow(0 0 40px #fdb91355)}
+.rib{background:var(--ac);transform:skewY(-1.2deg);margin:3vh 0}
+.tec{position:relative;padding:12vh 6vw;overflow:hidden;min-height:100svh;display:grid;align-content:center}
+.tec .bw{position:absolute;right:-26vmin;top:50%;width:84vmin;height:84vmin;margin-top:-42vmin;opacity:.9;will-change:transform}
+.tec .bw img{width:100%;height:100%}
+.tec .in{position:relative;z-index:2;max-width:560px}
+.tec h2{font-size:clamp(30px,6vw,64px);text-transform:uppercase}
+.tec p{color:#d2d2d2;margin:14px 0 22px;max-width:46ch}
+.tec ul{list-style:none;display:grid;gap:12px}
+.tec li{border-left:3px solid var(--ac);padding:10px 16px;background:#141414cc;font-weight:600}
+.tec li small{display:block;color:#9a9a9a;font-weight:500;font-size:13px}
+.rt{position:relative;padding:12vh 0 14vh;overflow:hidden;text-align:center}
+.rt h2{font-size:clamp(30px,6vw,64px);text-transform:uppercase;padding:0 6vw}
+.rt>p{color:#d2d2d2;margin:12px auto 0;max-width:48ch;padding:0 6vw}
+.rt .lane{position:relative;height:200px;margin:46px 0 0}
+.rt .line{position:absolute;left:6vw;right:6vw;bottom:26px;height:2px;background:repeating-linear-gradient(90deg,var(--ac2) 0 14px,#0000 14px 26px)}
+.rt .pin{position:absolute;bottom:8px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#d2d2d2}
+.rt .pin::before{content:"";display:block;width:12px;height:12px;background:var(--ac);transform:rotate(45deg);margin:0 auto 8px}
+.rt .pin.a{left:6vw}.rt .pin.b{right:6vw}
+.rt .mv{position:absolute;left:0;bottom:2px;width:min(260px,56vw);will-change:transform}
+.rt .mv img{width:100%;filter:drop-shadow(0 18px 20px #000b)}
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));max-width:980px;margin:0 auto;padding:0 6vw}
+.stp{border:1px solid #fdb91366;background:#101010;padding:22px;position:relative;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%)}
+.stp i{font-style:normal;font-weight:700;font-size:44px;color:transparent;-webkit-text-stroke:1.5px var(--ac2);display:block;line-height:1}
+.stp b{display:block;font-size:18px;margin:8px 0 4px;text-transform:uppercase}
+.stp span{color:#d2d2d2;font-size:14px}
+.how{padding:10vh 0}
+.how h2{font-size:clamp(28px,5.5vw,56px);text-transform:uppercase;text-align:center;margin-bottom:6vh;padding:0 6vw}
+.loja .n{font-size:clamp(90px,26vw,260px);-webkit-text-stroke:2px var(--ac2)}
+.loja .n small{font-size:.28em;display:block;letter-spacing:.2em;-webkit-text-stroke:0;color:var(--ac2);margin-top:-.2em}
+.mapb{display:inline-flex;margin-top:18px}
+@media(max-width:820px){.tec{padding:10vh 6vw;min-height:auto}.tec .bw{right:-40vmin;opacity:.55}}
+</style>
+</head>
+<body>
+<div id="sp"></div>
+<div id="pre"><div class="ring"></div><img src="img/logo_r1.png" alt="Sobre Rodas Motos Elétricas" width="1200" height="567"></div>
+<header>
+ <a class="lg" href="#topo" aria-label="Sobre Rodas"><img src="img/logo_r1.png" alt="Sobre Rodas" width="1200" height="567"></a>
+ <a class="btn" href="https://wa.me/5521992517807?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Sobre%20Rodas." target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp</span></a>
 </header>
+<main id="topo">
 <section class="hero">
-<div>
-<svg class="logo" viewBox="0 0 300 160" aria-label="Sobre Rodas 021"><circle cx="150" cy="80" r="78" fill="#FDB913"/><rect x="62" y="30" width="176" height="104" rx="26" fill="#0b0b0b"/><text x="150" y="68" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="38" fill="#FDB913" letter-spacing="2">SOBRE</text><text x="150" y="106" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="38" fill="#FDB913" letter-spacing="2">RODAS</text><text x="150" y="127" text-anchor="middle" font-family="Impact,Arial Black,sans-serif" font-size="16" fill="#fff" letter-spacing="6">021</text></svg>
-<h1>A maior loja de <em>motos elétricas</em> do Rio de Janeiro.</h1>
-<p>21x no cartão, pix ou dinheiro. Teste na prática, saia da loja pilotando.</p>
-<a class="btn" href="https://wa.me/5521973489925?text=Ol%C3%A1!%20Vi%20a%20Sobre%20Rodas%20e%20quero%20saber%20mais." target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg>Chamar um especialista</a>
-</div>
-<div class="stage"><img id="heroimg" src="img/lux-clean-a.webp" alt="Scooter elétrica Lux da Sobre Rodas"><div class="tag">LUX</div></div>
+ <div class="streaks" id="hstreaks" aria-hidden="true"></div><div class="slash" aria-hidden="true"></div><div class="slash r" aria-hidden="true"></div>
+ <div class="glow" aria-hidden="true"></div>
+ <img class="big-logo" src="img/logo_r1.png" alt="Sobre Rodas Motos Elétricas" width="1200" height="567">
+ <h1>Ser livre é viver <em>Sobre Rodas</em><span>Motos elétricas no Rio de Janeiro</span></h1>
+ <p class="sub">A maior loja de motos elétricas do RJ, como a própria Sobre Rodas se apresenta. Lojas em Nova Iguaçu, Unamar e Bento Ribeiro.</p>
+ <a class="btn" href="https://wa.me/5521992517807?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Sobre%20Rodas%20e%20quero%20conhecer%20as%20motos%20el%C3%A9tricas." target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chamar no WhatsApp</span></a>
+ <div class="bike" id="herobike"><img src="img/scooter_hero_r1.webp" alt="Scooter elétrica preta de perfil" width="1460" height="930" fetchpriority="high"><span class="tag">imagem ilustrativa</span></div>
+ <div class="cue">Role para acelerar</div>
 </section>
-<div class="marq"><span>MOTOS ELÉTRICAS · 21X NO CARTÃO · PIX OU DINHEIRO · TESTE NA PRÁTICA · SOBRE RODAS 021 · MOTOS ELÉTRICAS · 21X NO CARTÃO ·</span></div>
-<section class="scn" id="scn"><div class="sticky"><div class="txt" id="txt">
-<div class="on"><h2>Conheça a <b>Lux</b>.</h2><p>Scooter elétrica que a Sobre Rodas testa na prática antes de indicar. Imagem ilustrativa fiel à unidade da loja.</p></div>
-<div><h2>De <b>lado</b>, ela impressiona.</h2><p>Linhas retas, farol de LED e baú traseiro de série.</p></div>
-<div><h2>E por <b>trás</b>.</h2><p>Lanterna de LED e bagageiro com baú.</p></div>
-</div><div class="frames" id="frames"><img class="on" src="img/lux-clean-a.webp" alt="Lux vista frontal"><img src="img/lux-clean-b.webp" alt="Lux vista lateral"><img src="img/lux-clean-c.webp" alt="Lux vista traseira"><div class="wheel" id="wheel"></div></div></div></section>
-<section class="cat rv"><h2>Modelos da <b>loja</b></h2>
-<div class="card"><img src="img/lux-clean-a.webp" alt="Lux" loading="lazy"><div class="in"><h3>Lux</h3><small>Scooter elétrica, cor areia</small><a class="btn" href="https://wa.me/5521973489925?text=Ol%C3%A1!%20Quero%20saber%20sobre%20a%20scooter%20Lux." target="_blank" rel="noopener"><svg width="20" height="20"><use href="#wa"/></svg>Quero a Lux</a></div></div>
-<p class="note">Valores sob consulta. Demonstração: os outros modelos da loja (como a X11) entram assim que tivermos as fotos oficiais de cada um.</p></section>
-<section class="proof rv"><h2>Clientes que <b>saíram pilotando</b></h2>
-<div class="pr">
-<a href="https://www.instagram.com/sobrerodas021/reel/DgVQHDasYwj/" target="_blank" rel="noopener"><img src="img/cliente-12.webp" alt="Cliente saindo da loja" loading="lazy"><span>Nova scooter, direto da loja</span></a>
-<a href="https://www.instagram.com/sobrerodas021/reel/DgVNv_NPNaf/" target="_blank" rel="noopener"><img src="img/cliente-13.webp" alt="Cliente realizando o sonho" loading="lazy"><span>Realizando sonhos</span></a>
-<a href="https://www.instagram.com/sobrerodas021/reel/DgF6F6GRqXC/" target="_blank" rel="noopener"><img src="img/cliente-36.webp" alt="Primeiro treino em frente à loja" loading="lazy"><span>Do primeiro treino à pista</span></a>
-<a href="https://www.instagram.com/sobrerodas021/reel/DgF5qRNxK2y/" target="_blank" rel="noopener"><img src="img/cliente-37.webp" alt="Equipe acompanha desde a primeira volta" loading="lazy"><span>Nunca pilotou? A equipe acompanha</span></a>
-</div><p class="note">Fotos reais do Instagram da loja (@sobrerodas021).</p></section>
-<footer><div>Sobre Rodas | Motos elétricas<br><small>Demo feita pela Próxima IA</small></div>
-<div class="ic"><a href="https://wa.me/5521973489925" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a><a href="https://www.instagram.com/sobrerodas021/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#ig"/></svg></a></div></footer>
-<a class="fab" href="https://wa.me/5521973489925?text=Ol%C3%A1!%20Vi%20a%20Sobre%20Rodas%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
-<div id="ck"><span>Usamos cookies para melhorar sua experiência, conforme a LGPD. Análises só após você aceitar.</span><button class="a" id="ca">Aceitar</button><button class="r" id="cr">Recusar</button></div>
+
+<section class="ride" id="ride">
+ <div class="stage">
+  <div class="streaks" id="rstreaks" aria-hidden="true"></div>
+  <div class="txt"><h2>Chegou <em>a sua</em></h2><p>Uma das motos do catálogo cruzando a página. Role e acompanhe.</p></div>
+  <div class="road" aria-hidden="true"></div>
+  <div class="rider" id="rider">
+   <div class="stack" id="rstack" style="--fx:0.1452;--fy:0.7796;--fr:0.1260;--rx:0.8021;--ry:0.7817;--rr:0.1260">
+    <img class="wheel" id="wf" src="img/scooter_wheel_r1.webp" alt="" aria-hidden="true" width="560" height="560">
+    <img class="wheel" id="wr" src="img/scooter_wheel_r1.webp" alt="" aria-hidden="true" width="560" height="560">
+    <img class="frame" src="img/scooter_frame_r1.webp" alt="Scooter elétrica preta de perfil" width="1460" height="930">
+   </div>
+  </div>
+  <div class="spec"><div><b>1000W</b>potência</div><div><b>sob consulta</b>cor e disponibilidade</div></div>
+ </div>
+</section>
+
+<div class="rib" aria-hidden="true"><div><span>Motos elétricas</span>⚡<span>Catálogo completo</span>⚡<span>Revisão</span>⚡<span>Peças e acessórios</span>⚡<span>Motos elétricas</span>⚡<span>Catálogo completo</span>⚡<span>Revisão</span>⚡<span>Peças e acessórios</span>⚡</div></div>
+
+<section class="hs" id="modelos" data-hs>
+ <div class="stk">
+  <div class="streaks" aria-hidden="true"></div>
+  <div class="ti"><h2>Modelos <em>da loja</em></h2><p>Dados do catálogo oficial. Role para ver cada modelo e toque na imagem para outro ângulo.</p></div>
+  <div class="track" id="track">
+   <article class="card" data-card>
+    <div class="shot" data-flip><img class="a" src="img/m6h_a_r1.webp" alt="Scooter elétrica M6H branca em três quartos" width="1280" height="720" loading="lazy"><img class="b" src="img/m6h_b_r1.webp" alt="Scooter elétrica M6H branca de perfil" width="1280" height="720" loading="lazy"><span class="tag">imagem ilustrativa</span></div>
+    <div class="meta"><div class="kick">Scooter elétrica</div><h3>M6H</h3><p>1000W de potência, autonomia de até 70 km, velocidade de até 32 km/h, painel digital em LED e 100% à prova d’água.</p>
+     <a class="btn" href="https://wa.me/5521992517807?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Sobre%20Rodas.%20Quero%20saber%20da%20M6H." target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Consultar no WhatsApp</span></a><div class="hint">Toque na imagem para ver outro ângulo. Cores sob consulta.</div></div>
+   </article>
+   <article class="card" data-card>
+    <div class="shot" data-flip><img class="a" src="img/owin_a_r1.webp" alt="Scooter elétrica OWIN cinza em três quartos" width="1280" height="720" loading="lazy"><img class="b" src="img/owin_b_r1.webp" alt="Scooter elétrica OWIN cinza de perfil" width="1280" height="720" loading="lazy"><span class="tag">imagem ilustrativa</span></div>
+    <div class="meta"><div class="kick">Scooter elétrica</div><h3>OWIN</h3><p>1000W, autonomia de até 71 km, rodas de 12 polegadas, painel em LED e desbloqueio via bluetooth.</p>
+     <a class="btn" href="https://wa.me/5521992517807?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Sobre%20Rodas.%20Quero%20saber%20da%20OWIN." target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Consultar no WhatsApp</span></a><div class="hint">Toque na imagem para ver outro ângulo. Cores sob consulta.</div></div>
+   </article>
+   <article class="card" data-card>
+    <div class="shot" data-flip><img class="a" src="img/x11_a_r1.webp" alt="Moto elétrica X11 em três quartos" width="1280" height="720" loading="lazy"><img class="b" src="img/x11_b_r1.webp" alt="Moto elétrica X11 de perfil" width="1280" height="720" loading="lazy"><span class="tag">imagem ilustrativa</span></div>
+    <div class="meta"><div class="kick">Citycoco elétrica</div><h3>X11</h3><p>1000W, autonomia média de 50 km, sistema NFC, faróis e painel em LED. Suporta até 180 kg.</p>
+     <a class="btn" href="https://wa.me/5521992517807?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Sobre%20Rodas.%20Quero%20saber%20da%20X11." target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Consultar no WhatsApp</span></a><div class="hint">Toque na imagem para ver outro ângulo. Cores sob consulta.</div></div>
+   </article>
+   <article class="card" data-card>
+    <div class="shot" data-flip><img class="a" src="img/x16_a_r1.webp" alt="Moto elétrica X16 PRO vermelha em três quartos" width="1280" height="720" loading="lazy"><img class="b" src="img/x16_b_r1.webp" alt="Moto elétrica X16 PRO vermelha de perfil" width="1280" height="720" loading="lazy"><span class="tag">imagem ilustrativa</span></div>
+    <div class="meta"><div class="kick">Citycoco elétrica</div><h3>X16 PRO</h3><p>1000W, ré embutida, bluetooth com sistema de som, NFC e faróis, setas e lanternas full LED. Suporta até 180 kg.</p>
+     <a class="btn" href="https://wa.me/5521992517807?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Sobre%20Rodas.%20Quero%20saber%20da%20X16%20PRO." target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Consultar no WhatsApp</span></a><div class="hint">Toque na imagem para ver outro ângulo. Cores sob consulta.</div></div>
+   </article>
+   <article class="card" data-card>
+    <div class="shot" data-flip><img class="a" src="img/stake_a_r1.webp" alt="Scooter elétrica STAKE vermelha em três quartos" width="1280" height="720" loading="lazy"><img class="b" src="img/stake_b_r1.webp" alt="Scooter elétrica STAKE vermelha de perfil" width="1280" height="720" loading="lazy"><span class="tag">imagem ilustrativa</span></div>
+    <div class="meta"><div class="kick">Scooter elétrica</div><h3>STAKE</h3><p>1000W, baú de 25L na cor da moto, ré embutida, bluetooth com sistema de som e freio a disco dianteiro e traseiro.</p>
+     <a class="btn" href="https://wa.me/5521992517807?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Sobre%20Rodas.%20Quero%20saber%20da%20STAKE." target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Consultar no WhatsApp</span></a><div class="hint">Toque na imagem para ver outro ângulo. Cores sob consulta.</div></div>
+   </article>
+   <article class="card" data-card>
+    <div class="shot" data-flip><img class="a" src="img/cytron_a_r1.webp" alt="Scooter elétrica CYTRON preta em três quartos" width="1280" height="720" loading="lazy"><img class="b" src="img/cytron_b_r1.webp" alt="Scooter elétrica CYTRON preta de perfil" width="1280" height="720" loading="lazy"><span class="tag">imagem ilustrativa</span></div>
+    <div class="meta"><div class="kick">Scooter elétrica</div><h3>CYTRON</h3><p>1000W, LED personalizável via app, piloto automático, ré embutida, bluetooth com som e baú na cor da moto.</p>
+     <a class="btn" href="https://wa.me/5521992517807?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Sobre%20Rodas.%20Quero%20saber%20da%20CYTRON." target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Consultar no WhatsApp</span></a><div class="hint">Toque na imagem para ver outro ângulo. Cores sob consulta.</div></div>
+   </article>
+   <article class="card" data-card>
+    <div class="shot" data-flip><img class="a" src="img/savage_a_r1.webp" alt="Scooter elétrica SAVAGE verde em três quartos" width="1280" height="720" loading="lazy"><img class="b" src="img/savage_b_r1.webp" alt="Scooter elétrica SAVAGE verde de perfil" width="1280" height="720" loading="lazy"><span class="tag">imagem ilustrativa</span></div>
+    <div class="meta"><div class="kick">Scooter elétrica</div><h3>SAVAGE</h3><p>1000W, LED personalizável via app, piloto automático, frenagem CBS, ré embutida e baú na cor da moto.</p>
+     <a class="btn" href="https://wa.me/5521992517807?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Sobre%20Rodas.%20Quero%20saber%20da%20SAVAGE." target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Consultar no WhatsApp</span></a><div class="hint">Toque na imagem para ver outro ângulo. Cores sob consulta.</div></div>
+   </article>
+   <article class="card" data-card>
+    <div class="shot" data-flip><img class="a" src="img/vitra_a_r1.webp" alt="Scooter elétrica VITRA verde em três quartos" width="1280" height="720" loading="lazy"><img class="b" src="img/vitra_b_r1.webp" alt="Scooter elétrica VITRA verde de perfil" width="1280" height="720" loading="lazy"><span class="tag">imagem ilustrativa</span></div>
+    <div class="meta"><div class="kick">Scooter elétrica</div><h3>VITRA</h3><p>1000W, painel em LED, piloto automático, curso de suspensão longo, ré embutida e baú espaçoso.</p>
+     <a class="btn" href="https://wa.me/5521992517807?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Sobre%20Rodas.%20Quero%20saber%20da%20VITRA." target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Consultar no WhatsApp</span></a><div class="hint">Toque na imagem para ver outro ângulo. Cores sob consulta.</div></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="tec" id="tecnica">
+ <div class="slash r" aria-hidden="true"></div>
+ <div class="bw" id="bw"><img src="img/scooter_wheel_r1.webp" alt="" aria-hidden="true" width="560" height="560" loading="lazy"></div>
+ <div class="in">
+  <h2 class="rv">Depois da compra, <em>a Sobre Rodas segue com você</em></h2>
+  <p class="rv">Revisão, peças e acessórios para a sua moto elétrica.</p>
+  <ul>
+   <li class="rv">Revisão<small>Fale com a loja para agendar a revisão da sua moto.</small></li>
+   <li class="rv" style="--d:.1s">Peças e acessórios<small>Consulte a disponibilidade para o seu modelo.</small></li>
+   <li class="rv" style="--d:.2s">Equipe de especialistas<small>Atendimento direto pelo WhatsApp, com quem entende de moto elétrica.</small></li>
+  </ul>
+ </div>
+</section>
+
+<section class="rt" id="entrega">
+ <h2 class="rv">Do catálogo <em>para a sua rua</em></h2>
+ <p>Escolha o modelo, confirme a cor disponível e chame a loja no WhatsApp.</p>
+ <div class="lane" id="lane"><div class="line"></div><span class="pin a">Catálogo</span><span class="pin b">Sua rua</span>
+  <div class="mv" id="mv"><img src="img/scooter_hero_r1.webp" alt="Scooter elétrica preta de perfil" width="1460" height="930" loading="lazy"></div>
+ </div>
+</section>
+
+<section class="how">
+ <h2 class="rv">Como <em>funciona</em></h2>
+ <div class="steps">
+  <div class="stp rv"><i>01</i><b>Chame no WhatsApp</b><span>Fale com a loja e diga o modelo que te interessou.</span></div>
+  <div class="stp rv" style="--d:.1s"><i>02</i><b>Escolha o modelo</b><span>Consulte as cores disponíveis e tire as dúvidas com a equipe.</span></div>
+  <div class="stp rv" style="--d:.2s"><i>03</i><b>Visite a loja</b><span>Conheça a moto de perto em uma das lojas.</span></div>
+ </div>
+</section>
+
+<section class="loja" id="loja">
+ <div class="n" id="num">SR<small>LOJAS</small></div>
+ <h2>Venha conhecer a <em>Sobre Rodas</em></h2>
+ <p>Motos elétricas no Rio de Janeiro. Escolha a loja mais perto de você.</p>
+ <div class="info">
+  <div class="rv"><b>Nova Iguaçu</b>Av. Getúlio de Moura, 998<br>Centro, Nova Iguaçu, RJ</div>
+  <div class="rv" style="--d:.1s"><b>Unamar</b>Av. Independência, 500, Lote 16, QD 15<br>Unamar, Cabo Frio, RJ</div>
+  <div class="rv" style="--d:.2s"><b>Bento Ribeiro</b>Rio de Janeiro, RJ<br>Chame no WhatsApp para o endereço</div>
+ </div>
+ <a class="btn mapb" href="https://www.google.com/maps/search/?api=1&query=Sobre%20Rodas%20Motos%20El%C3%A9tricas%20Av.%20Get%C3%BAlio%20de%20Moura%20998%20Centro%20Nova%20Igua%C3%A7u" target="_blank" rel="noopener"><span>Mapa de Nova Iguaçu</span></a>
+</section>
+
+<section class="cta">
+ <h2 class="rv">Qual vai ser <br>a <em>sua?</em></h2>
+ <a class="btn rv" href="https://wa.me/5521992517807?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Sobre%20Rodas." target="_blank" rel="noopener"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chamar a Sobre Rodas</span></a>
+</section>
+</main>
+
+<footer>
+ <div class="fl"><img src="img/logo_r1.png" alt="Sobre Rodas Motos Elétricas" width="1200" height="567"></div>
+ <div class="soc">
+  <a href="https://wa.me/5521992517807" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+  <a href="https://www.instagram.com/sobrerodas021/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg></a>
+ </div>
+ <small>Nova Iguaçu, Unamar e Bento Ribeiro</small>
+ <small><a href="#" data-pv>Privacidade e cookies</a></small>
+ <div class="cr">Demo feita pela Próxima IA</div>
+</footer>
+<a class="fab" href="https://wa.me/5521992517807" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="wi" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+<div id="ck"><p>Usamos cookies para melhorar a sua experiência. Estatísticas só são ativadas se você aceitar. <a href="#" data-pv>Privacidade</a></p><div class="b"><button data-v="no">Recusar</button><button class="p" data-v="yes">Aceitar</button></div></div>
+<div id="pv"><div><h3>Privacidade (LGPD)</h3><p>Esta página é uma demonstração. Não coletamos dados pessoais nesta versão. Se você aceitar os cookies, apenas estatísticas anônimas de visita poderão ser usadas. Você pode recusar a qualquer momento. Os botões de WhatsApp abrem uma conversa direta com a loja.</p><button class="x">Fechar</button></div></div>
+
 <script>
-const $=s=>document.querySelector(s);
-if(localStorage.getItem('ck_sr')){const b=$('#ck');if(b)b.remove()}
-['ca','cr'].forEach(i=>{const b=$('#'+i);if(b)b.onclick=()=>{localStorage.setItem('ck_sr',i);$('#ck').remove()}});
-const fr=[...document.querySelectorAll('#frames img')],tx=[...document.querySelectorAll('#txt>div')],scn=$('#scn');
-function f(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;$('#prog').style.setProperty('--p',(y/h*100)+'%');
-$('#heroimg').style.setProperty('--py',Math.min(y,600)*-.06+'px');
-const r=scn.getBoundingClientRect(),t=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight))),k=Math.min(2,Math.floor(t*3));
-fr.forEach((e,i)=>e.classList.toggle('on',i===k));tx.forEach((e,i)=>e.classList.toggle('on',i===k));$('#wheel').style.setProperty('--r',(y*0.6)+'deg')}
-addEventListener('scroll',f,{passive:true});f();
-const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.15});document.querySelectorAll('.rv').forEach(e=>io.observe(e));
-</script></body></html>
+(function(){
+var red=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var $=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+function clamp(v,a,b){return v<a?a:v>b?b:v}
+setTimeout(function(){document.getElementById('pre').classList.add('done')},red?0:1100);
+
+var hs=document.getElementById('hstreaks'),hb=document.getElementById('herobike');
+var ride=document.getElementById('ride'),rider=document.getElementById('rider'),rs=document.getElementById('rstreaks');
+var rstack=document.getElementById('rstack'),wf=document.getElementById('wf'),wr=document.getElementById('wr');
+var cs=getComputedStyle(rstack);
+function g(n){return parseFloat(cs.getPropertyValue(n))}
+var G={fx:g('--fx'),fy:g('--fy'),fr:g('--fr'),rx:g('--rx'),ry:g('--ry'),rr:g('--rr')};
+function lay(){var W=rstack.offsetWidth,H=rstack.offsetHeight;
+ wf.style.width=(G.fr*200)+'%';wf.style.left=((G.fx-G.fr)*100)+'%';wf.style.top=((G.fy*H-G.fr*W)/H*100)+'%';
+ wr.style.width=(G.rr*200)+'%';wr.style.left=((G.rx-G.rr)*100)+'%';wr.style.top=((G.ry*H-G.rr*W)/H*100)+'%';}
+addEventListener('resize',lay);addEventListener('load',lay);lay();
+
+var hsec=document.querySelector('[data-hs]'),track=document.getElementById('track'),cards=$('[data-card]'),dist=0;
+function measure(){
+ if(red){hsec.style.height='';return}
+ dist=Math.max(0,track.scrollWidth-innerWidth);
+ hsec.style.height=(innerHeight+dist*1.1)+'px';
+}
+addEventListener('resize',measure);addEventListener('load',measure);measure();
+var num=document.getElementById('num'),sp=document.getElementById('sp'),bw=document.getElementById('bw'),mv=document.getElementById('mv'),rt=document.getElementById('entrega'),tec=document.getElementById('tecnica');
+
+function frame(){
+ var y=scrollY,vh=innerHeight,vw=innerWidth;
+ var m=document.documentElement.scrollHeight-vh;sp.style.transform='scaleX('+(m>0?y/m:0)+')';
+ if(!red){
+  hs.style.transform='translateY('+(y*.2)+'px)';
+  hb.style.transform='translateY('+(y*-.06)+'px) rotate('+(y*.004)+'deg)';
+  var r=ride.getBoundingClientRect(),p=clamp(-r.top/(ride.offsetHeight-vh),0,1);
+  var w=rider.offsetWidth,x=-w*.8+p*(vw+w*1.6);
+  rider.style.transform='translateX('+x+'px) rotate('+(-3+p*6)+'deg)';
+  wf.style.transform='rotate('+(x/(G.fr*w)*57.2958)+'deg)';
+  wr.style.transform='rotate('+(x/(G.rr*w)*57.2958)+'deg)';
+  rs.style.transform='translateX('+(-p*60)+'%)';
+  var h=hsec.getBoundingClientRect(),hp=clamp(-h.top/(hsec.offsetHeight-vh),0,1);
+  track.style.transform='translateX('+(-hp*dist)+'px)';
+  cards.forEach(function(c){
+   var b=c.getBoundingClientRect(),o=((b.left+b.width/2)-vw/2)/vw;
+   c.style.transform='perspective(900px) rotateY('+clamp(o*-14,-16,16)+'deg) scale('+(1-Math.min(Math.abs(o),1)*.06)+')';
+   var im=c.querySelectorAll('.shot img');for(var i=0;i<im.length;i++)im[i].style.transform='translateX('+(o*-26)+'px) scale(1.12)';
+  });
+  var tb=tec.getBoundingClientRect(),tp=clamp((vh-tb.top)/(vh+tb.height),0,1);bw.style.transform='rotate('+(tp*-540)+'deg)';
+  var rb=document.getElementById('lane').getBoundingClientRect(),rp=clamp((vh-rb.top-60)/(vh*.8),0,1),lw=rt.offsetWidth,mw=mv.offsetWidth;
+  mv.style.transform='translateX('+(-mw+rp*(lw+mw))+'px)';
+  var l=document.getElementById('loja').getBoundingClientRect(),lp=clamp((vh-l.top)/(vh+l.height),0,1);
+  num.style.transform='translateX('+((lp-.5)*-80)+'px) scale('+(.9+lp*.2)+')';
+ }
+ requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+$('[data-flip]').forEach(function(s){s.addEventListener('click',function(){s.classList.toggle('flip')})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+$('.rv').forEach(function(e){io.observe(e)});
+
+var ck=document.getElementById('ck'),K='sobrerodas_ck';
+try{if(!localStorage.getItem(K))setTimeout(function(){ck.classList.add('show')},1400)}catch(e){setTimeout(function(){ck.classList.add('show')},1400)}
+$('#ck button').forEach(function(b){b.addEventListener('click',function(){ck.classList.remove('show');try{localStorage.setItem(K,b.getAttribute('data-v'))}catch(e){}})});
+$('[data-pv]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();document.getElementById('pv').classList.add('show')})});
+$('#pv .x').forEach(function(a){a.addEventListener('click',function(){document.getElementById('pv').classList.remove('show')})});
+})();
+</script>
+</body>
+</html>
