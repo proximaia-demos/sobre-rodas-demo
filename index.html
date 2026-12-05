@@ -61,7 +61,7 @@ footer{position:relative;z-index:1;border-top:1px solid #2a2a2a;padding:36px 6vw
 #ck{position:fixed;left:14px;right:14px;bottom:92px;z-index:50;background:#fff;color:#111;border-radius:14px;padding:14px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;max-width:640px;font-size:14px}
 #ck button{border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer}#ck .a{background:#111;color:#fff}#ck .r{background:#eee}
 .rv{opacity:0;transform:translateY(40px);transition:.8s}.rv.in{opacity:1;transform:none}
-@media(max-width:820px){.hero,.sticky{grid-template-columns:1fr}.hero{padding-top:84px;text-align:left}.stage{height:62vh}.sticky{align-content:center;gap:10px;padding-top:56px}.frames{height:52vh}.sticky .txt{height:170px}.card{grid-template-columns:1fr}.pr{grid-template-columns:repeat(2,1fr)}.wheel{width:60px;height:60px}}
+@media(max-width:820px){.hero,.sticky{grid-template-columns:1fr}.hero{padding-top:84px;text-align:left}header .btn{padding:10px 15px;font-size:13px}.stage{height:62vh}.sticky{align-content:center;gap:10px;padding-top:56px}.frames{height:52vh}.sticky .txt{height:170px}.card{grid-template-columns:1fr}.pr{grid-template-columns:repeat(2,1fr)}.wheel{width:60px;height:60px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style></head><body>
 <div class="prog" id="prog"></div><div class="grid"></div>
@@ -101,8 +101,8 @@ footer{position:relative;z-index:1;border-top:1px solid #2a2a2a;padding:36px 6vw
 <div id="ck"><span>Usamos cookies para melhorar sua experiência, conforme a LGPD. Análises só após você aceitar.</span><button class="a" id="ca">Aceitar</button><button class="r" id="cr">Recusar</button></div>
 <script>
 const $=s=>document.querySelector(s);
-if(localStorage.getItem('ck'))$('#ck').remove();
-['ca','cr'].forEach(i=>$('#'+i).onclick=()=>{localStorage.setItem('ck',i);$('#ck').remove()});
+if(localStorage.getItem('ck_sr')){const b=$('#ck');if(b)b.remove()}
+['ca','cr'].forEach(i=>{const b=$('#'+i);if(b)b.onclick=()=>{localStorage.setItem('ck_sr',i);$('#ck').remove()}});
 const fr=[...document.querySelectorAll('#frames img')],tx=[...document.querySelectorAll('#txt>div')],scn=$('#scn');
 function f(){const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;$('#prog').style.setProperty('--p',(y/h*100)+'%');
 $('#heroimg').style.setProperty('--py',Math.min(y,600)*-.06+'px');
